@@ -6,6 +6,7 @@ This folder holds design notes and runbooks for the Groundwork repo. It is not u
 
 | Document | Use it when you need… |
 |----------|------------------------|
+| [ELI5](./ELI5.md) | A plain-language tour of Groundwork, RAG, the Playground, and demonstration vs live — no jargon required |
 | [Demonstration mode](./demonstration-mode.md) | To run the portfolio demo without OpenAI, understand recorded fixtures, env vars, and Playground behavior |
 | [Architecture](./architecture.md) | A high-level picture of the RAG pipeline, components, and data flow |
 | [Implementation assumptions](./ASSUMPTIONS.md) | Branding rules (BLP), runtime choices, security scaffold, and historical decisions |

@@ -59,7 +59,7 @@ Set `DEMONSTRATION_MODE=true` or omit `OPENAI_API_KEY` to run without live infer
 - [ ] Index explorer, evaluations
 - [ ] Tests, deployment docs, full handbook dataset
 
-See [`docs/README.md`](docs/README.md) for documentation index; [demonstration mode](docs/demonstration-mode.md) and [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md) for env and branding assumptions.
+See [`docs/README.md`](docs/README.md) for documentation index; [ELI5](docs/ELI5.md) for a plain-language overview; [demonstration mode](docs/demonstration-mode.md) and [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md) for env and branding assumptions.
 
 ## Branding
 

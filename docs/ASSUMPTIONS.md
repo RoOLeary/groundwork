@@ -2,7 +2,6 @@
 
 ## Branding (from `blp27`)
 
-The reference project **blp27** (`/Users/ronanoleary/code/blp27`) was inspected and not modified.
 
 | Element | Adopted convention |
 |--------|---------------------|
