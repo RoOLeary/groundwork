@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Outfit", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-blp-ink: #000000;
+  --color-blp-paper: #ffffff;
+  --color-blp-accent: #dc2626;
+  --color-blp-teal: #0c272e;
+  --color-blp-muted: #525252;
+  --color-blp-border: #e5e5e5;
+}
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  body {
+    @apply bg-blp-paper text-blp-ink font-sans dark:bg-neutral-950 dark:text-neutral-100;
+  }
+}

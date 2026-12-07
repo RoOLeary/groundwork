@@ -1,0 +1,16 @@
+{
+  "name": "groundwork",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Groundwork — Retrieval-Augmented Knowledge Engine (Busy Little Pixels)",
+  "packageManager": "pnpm@10.34.7",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @groundwork/web --filter @groundwork/api run dev",
+    "dev:web": "pnpm --filter @groundwork/web dev",
+    "dev:api": "pnpm --filter @groundwork/api dev",
+    "build": "pnpm run -r build",
+    "typecheck": "pnpm run -r typecheck",
+    "test": "pnpm run -r test",
+    "lint": "pnpm run -r lint"
+  }
+}

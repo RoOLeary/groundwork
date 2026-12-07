@@ -1,0 +1,12 @@
+name = "groundwork-api"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+[vars]
+APP_VERSION = "0.1.0"
+
+# Optional non-secret (or set via `wrangler secret put` / dashboard for deploy):
+# DEMONSTRATION_MODE = "true"  # force fixtures when OPENAI_API_KEY is also set
+#
+# Secrets (set via `wrangler secret put`):
+# OPENAI_API_KEY, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, ADMIN_API_KEY
